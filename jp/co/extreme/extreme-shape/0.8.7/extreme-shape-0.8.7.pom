@@ -5,4 +5,29 @@
   <groupId>jp.co.extreme</groupId>
   <artifactId>extreme-shape</artifactId>
   <version>0.8.7</version>
+
+  <dependencies>
+
+    <dependency>
+      <groupId>com.google.zxing</groupId>
+      <artifactId>core</artifactId>
+      <version>3.5.3</version>
+    </dependency>
+
+    <dependency>
+      <groupId>com.google.zxing</groupId>
+      <artifactId>javase</artifactId>
+      <version>3.5.3</version>
+    </dependency>
+
+    <!-- Referenced by com.google.zxing-javase
+    <dependency>
+      <groupId>com.beust</groupId>
+      <artifactId>jcommander</artifactId>
+      <version>1.78</version>
+    </dependency>
+    -->
+
+   </dependencies>
+
 </project>
