@@ -8,6 +8,7 @@
 
   <dependencies>
 
+    <!--
     <dependency>
       <groupId>javax.media</groupId>
       <artifactId>jai_codec</artifactId>
@@ -31,6 +32,7 @@
       <artifactId>jai-imageio-core</artifactId>
       <version>1.4.0</version>
     </dependency>
+    -->
 
     <dependency>
       <groupId>javax.media</groupId>
