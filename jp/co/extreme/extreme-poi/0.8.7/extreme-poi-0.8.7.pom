@@ -66,6 +66,32 @@
       <version>0.8.7</version>
     </dependency>
 
+    <dependency>
+      <groupId>jp.co.extreme</groupId>
+      <artifactId>extreme-html</artifactId>
+      <version>0.8.7</version>
+    </dependency>
+
+    <dependency>
+      <groupId>jp.co.extreme</groupId>
+      <artifactId>extreme-awt</artifactId>
+      <version>0.8.7</version>
+    </dependency>
+
+    <dependency>
+      <groupId>jp.co.extreme</groupId>
+      <artifactId>extreme-shape</artifactId>
+      <version>0.8.7</version>
+    </dependency>
+
+    <dependency>
+      <groupId>jp.co.extreme</groupId>
+      <artifactId>extreme-doc</artifactId>
+      <version>0.8.7</version>
+    </dependency>
+
+
+
    </dependencies>
 
 </project>
