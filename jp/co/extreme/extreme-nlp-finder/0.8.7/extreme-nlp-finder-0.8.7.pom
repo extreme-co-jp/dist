@@ -72,7 +72,6 @@
       <artifactId>kuromoji-ipadic</artifactId>
       <version>0.9.0</version>
     </dependency>
-    -->
 
     <dependency>
       <groupId>com.atilika.kuromoji</groupId>
@@ -84,6 +83,19 @@
       <groupId>com.atilika.kuromoji</groupId>
       <artifactId>kuromoji-ipadic</artifactId>
       <version>1.0-SNAPSHOT</version>
+    </dependency>
+    -->
+
+    <dependency>
+      <groupId>com.atilika.kuromoji</groupId>
+      <artifactId>kuromoji-core</artifactId>
+      <version>1.0.0</version>
+    </dependency>
+ 
+    <dependency>
+      <groupId>com.atilika.kuromoji</groupId>
+      <artifactId>kuromoji-ipadic</artifactId>
+      <version>1.0.0</version>
     </dependency>
 
 
