@@ -5,4 +5,40 @@
   <groupId>jp.co.extreme</groupId>
   <artifactId>extreme-fx</artifactId>
   <version>0.8.7</version>
+
+  <repositories>
+    <repository>
+      <id>extreme-co-jp-github</id>
+      <url>https://extreme-co-jp.github.io/dist</url>
+    </repository>
+  </repositories>
+
+  <dependencies>
+
+    <dependency>
+      <groupId>jp.co.extreme</groupId>
+      <artifactId>extreme-base</artifactId>
+      <version>0.8.7</version>
+    </dependency>
+
+    <dependency>
+      <groupId>jp.co.extreme</groupId>
+      <artifactId>extreme-awt</artifactId>
+      <version>0.8.7</version>
+    </dependency>
+
+    <dependency>
+      <groupId>jp.co.extreme</groupId>
+      <artifactId>extreme-html</artifactId>
+      <version>0.8.7</version>
+    </dependency>
+
+    <dependency>
+      <groupId>jp.co.extreme</groupId>
+      <artifactId>extreme-swing</artifactId>
+      <version>0.8.7</version>
+    </dependency>
+
+  </dependencies>
+
 </project>

@@ -6,6 +6,13 @@
   <artifactId>extreme-web1</artifactId>
   <version>0.8.7</version>
 
+  <repositories>
+    <repository>
+      <id>extreme-co-jp-github</id>
+      <url>https://extreme-co-jp.github.io/dist</url>
+    </repository>
+  </repositories>
+
   <dependencies>
 
     <dependency>
@@ -57,6 +64,15 @@
       <groupId>org.eclipse.jetty</groupId>
       <artifactId>jetty-util</artifactId>
       <version>9.4.58.v20250814</version>
+    </dependency>
+
+
+
+
+    <dependency>
+      <groupId>jp.co.extreme</groupId>
+      <artifactId>extreme-base</artifactId>
+      <version>0.8.7</version>
     </dependency>
 
   </dependencies>

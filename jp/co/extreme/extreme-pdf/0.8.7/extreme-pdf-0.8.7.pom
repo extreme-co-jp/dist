@@ -6,6 +6,13 @@
   <artifactId>extreme-pdf</artifactId>
   <version>0.8.7</version>
 
+  <repositories>
+    <repository>
+      <id>extreme-co-jp-github</id>
+      <url>https://extreme-co-jp.github.io/dist</url>
+    </repository>
+  </repositories>
+
   <dependencies>
 
     <dependency>
@@ -48,6 +55,15 @@
       <groupId>com.itextpdf</groupId>
       <artifactId>itext-asian</artifactId>
       <version>5.2.0</version>
+    </dependency>
+
+
+
+
+    <dependency>
+      <groupId>jp.co.extreme</groupId>
+      <artifactId>extreme-base</artifactId>
+      <version>0.8.7</version>
     </dependency>
 
   </dependencies>
